@@ -60,7 +60,7 @@ gitGraph
    >>>>>>> main
    ```
 
-1. After some inspection, we decide to keep the version from the compare branch. Remove the base branch version by deleting then content between `=======` and `>>>>>>> main`.
+1. After some inspection, we decide to keep the version from the compare branch. Remove the base branch version by deleting the content between `=======` and `>>>>>>> main`.
 
    ```txt
    <<<<<<< my-resume
